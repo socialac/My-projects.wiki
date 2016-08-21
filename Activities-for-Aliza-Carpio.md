@@ -1,1 +1,1 @@
-Month||Project Name||Description
+Month || Project Name ||Description
